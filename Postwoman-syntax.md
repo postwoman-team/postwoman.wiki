@@ -15,7 +15,7 @@ The command is defined by postwoman code, and will always be downcased, with no 
 ### Postwoman data values
 **Postwoman data values** is the way you can write a valid value in postwoman. Anything you write in such a context will turn into a string, unless it's a reserved word. 
 
-#### Enforce it`s a string
+### Enforce it`s a string
 To enforce your value to be string, surround it by single quotes `'` or double quotes `"`. You will be also using this when your value has whitespaces, so that the parser doesn't misinterpret your command call.
 
 #### Reserved words
